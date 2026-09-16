@@ -10,5 +10,8 @@
     "myst-migrate": "^1.6.4",
     "tex-to-myst": "^1.0.42",
     "unist-builder": "^4.0.0"
+  },
+  "resolutions": {
+    "nanoid": "^5.1.16"
   }
 }
