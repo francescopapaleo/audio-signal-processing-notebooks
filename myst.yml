@@ -49,9 +49,9 @@ project:
         - file: docs/02_digital_audio/02_quantization.ipynb
         - file: docs/02_digital_audio/03_waveforms.ipynb
         - file: docs/02_digital_audio/04_normalization_dc_rms.ipynb
-        - file: docs/02_digital_audio/loudness.ipynb
-        - file: docs/02_digital_audio/sound_music_descriptors.ipynb
-        - file: docs/02_digital_audio/working_with_audio_files.ipynb
+        - file: docs/02_digital_audio/06_loudness.ipynb
+        - file: docs/02_digital_audio/07_sound_music_descriptors.ipynb
+        - file: docs/02_digital_audio/08_working_with_audio_files.ipynb
     - title: Mathematics
       children:
         - file: docs/03_mathematics/13_complex_numbers.ipynb
