@@ -16,9 +16,8 @@ The live site shows the original notebooks too, except those ticked below.
 
 ## Next steps
 
-1. Approve the definition of intensity in `03_amplitude_power_dB` (edited locally, not committed).
+1. Write the notebook on mono, stereo and mid-side from the literature, as the first page of the Spatial Audio chapter (`08_spatial_audio/01_mono_stereo_mid_side`).
 2. Review `13_complex_numbers`, then continue in the order of the checklist.
-3. Write the notebook on mono, stereo and mid-side from the literature, as the first page of the Spatial Audio chapter (`08_spatial_audio/01_mono_stereo_mid_side`).
 
 ## Checklist
 
@@ -27,7 +26,7 @@ checked against the literature.
 
 - [x] `01_sound_waves`: reviewed and published, 2026-12-30
 - [x] `02_phase`: reviewed and published, 2026-12-30
-- [x] `03_amplitude_power_dB`: reviewed and published, 2026-12-30; a definition of intensity is to be approved
+- [x] `03_amplitude_power_dB`: reviewed and published, 2026-12-30; definition of intensity added
 - [x] `00_digital_audio_fundamentals`: written and published, 2026-12-30
 - [x] `01_sampling`: reviewed and published, 2026-12-30
 - [x] `02_quantization`: reviewed and published, 2026-12-30
