@@ -18,7 +18,7 @@ The live site shows the original notebooks too, except those ticked below.
 
 1. Approve the definition of intensity in `03_amplitude_power_dB` (edited locally, not committed).
 2. Review `13_complex_numbers`, then continue in the order of the checklist.
-3. Write the mid-side notebook as `02_digital_audio/05_mid_side_processing`.
+3. Write the notebook on mono, stereo and mid-side from the literature, as the first page of the Spatial Audio chapter (`08_spatial_audio/01_mono_stereo_mid_side`).
 
 ## Checklist
 
@@ -33,9 +33,10 @@ checked against the literature.
 - [x] `02_quantization`: reviewed and published, 2026-12-30
 - [x] `03_waveforms`: reviewed and published, 2026-12-30
 - [x] `04_normalization_dc_rms`: reviewed and published, 2026-12-30
-- [x] `06_loudness`: written and published, 2026-12-30
-- [x] `07_spatial_audio_formats`: written and published, 2026-12-30
-- [x] `08_working_with_audio_files`: reviewed and published, 2026-12-30
+- [x] `05_loudness`: written and published, 2026-12-30
+- [x] `08_spatial_audio/02_spatial_audio_formats`: written and published, 2026-12-30; shortened to an overview
+- [x] `08_spatial_audio/03_amplitude_panning` and `04_binaural_audio`: content moved from the overview and published, 2026-12-30
+- [x] `06_working_with_audio_files`: reviewed and published, 2026-12-30
 - [ ] `13_complex_numbers`
 - [ ] `14_linear_algebra_basics`: broken tutorial link
 - [ ] `15_linear_and_non-linear_systems`: marked "under construction"
@@ -54,8 +55,9 @@ checked against the literature.
 - [ ] `24_spring_reverb`: to verify, dry/wet mix and trimming of the impulse response
 - [ ] `25_sweep_tone_analysis`: sample rate changes from 48000 to 44100; signed by Xavier Lizarraga, permission to confirm
 - [ ] `26_feedback_delay_network`: title only
-- [ ] `08_sound_music_description/01_sound_music_descriptors`: definitions only
-- [ ] New notebook on mid-side processing: requested, to be rewritten from the literature
+- [ ] `09_sound_music_description/01_sound_music_descriptors`: definitions only
+- [ ] New notebook on sound field reconstruction (Ambisonics and Wave Field Synthesis), `08_spatial_audio/05`: proposed, to be written from the literature
+- [ ] New notebook on mono, stereo and mid-side, `08_spatial_audio/01_mono_stereo_mid_side`: requested, to be rewritten from the literature
 
 ## Project changes, December 2026
 

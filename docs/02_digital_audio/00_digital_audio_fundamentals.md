@@ -45,4 +45,4 @@ The number of channels describes how many audio signals are stored and played to
 - **Stereo**: two channels, left and right.
 - **Multichannel**: more than two channels. In an extended sense, this covers every format for spatial audio: channels for a set of loudspeakers, sound objects with their positions, or a complete sound scene {cite:p}`itu2051`.
 
-See [Spatial Audio Formats](./07_spatial_audio_formats.ipynb) for more on multichannel audio.
+See [Spatial Audio Formats](../08_spatial_audio/02_spatial_audio_formats.ipynb) for more on multichannel audio.
