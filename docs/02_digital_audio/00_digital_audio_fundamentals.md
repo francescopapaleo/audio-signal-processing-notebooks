@@ -57,7 +57,7 @@ Each channel is associated with a specific loudspeaker. Recommendation ITU-R BS.
 The middle layer is at the same level as the listener.
 
 :::{attention}
-The order of the channels matters when exchanging files. In a WAV file with a channel mask, a 5.1 signal is stored in this order: front left, front right, front center, LFE, back left, back right {cite:p}`microsoft_waveformatextensible`.
+The order of the channels matters when exchanging files. A WAV file can include a channel mask, which identifies the loudspeaker position of each channel {cite:p}`ebu3306`. The channels follow the order of the mask {cite:p}`wikipedia_surround`. For 5.1, this order is: front left, front right, front center, LFE, back left, back right.
 :::
 
 ### Object-Based
