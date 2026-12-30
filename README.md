@@ -1,141 +1,66 @@
-# Audio Signal Processing with Python
+# Audio Signal Processing Notebooks
 
-This repository hosts a Jupyter Book, deployed via GitHub Pages on the gh-pages branch. Below are the steps to update and redeploy the book automatically.
+An open book that explains audio signal processing with Python, plots and sound examples.
 
-## Prerequisites
+**Read it online: <https://francescopapaleo.net/audio-signal-processing-notebooks/>**
 
-Ensure you have Jupyter Book installed:
+## Contents
 
-    pip install jupyter-book
+1. Fundamentals of sound: sound waves, phase, amplitude and decibels
+2. Digital audio: sampling, quantization, waveforms, levels, loudness, spatial audio formats, audio files
+3. Mathematics: complex numbers, linear algebra, linear systems
+4. Time analysis
+5. Frequency domain: Fourier transform, filters
+6. Convolution: impulse responses, sweep measurements
+7. Reverberation: convolution, spring and feedback delay network reverbs
+8. Sound and music description
 
-Ensure GitHub Actions is enabled for this repository under GitHub → Settings → Actions → General.
+The table of contents is defined in `myst.yml`.
 
-### Use cookiecutter-jupyter-book to Generate the Project
+## Run the Notebooks
 
-If you are starting a new Jupyter Book project, you can use the official cookiecutter template:
+You need Python 3, [Git LFS](https://git-lfs.com) for the audio files, and [SoX](https://sourceforge.net/projects/sox/) for the notebook on audio files. On macOS:
 
-    pip install cookiecutter
-    
-    cookiecutter https://github.com/executablebooks/cookiecutter-jupyter-book
-
-During setup:
-
-- When prompted for `include_ci`, choose GitHub to automatically generate the GitHub Actions workflow for deployment.
-
-If you already have an existing Jupyter Book repository, you can manually add the GitHub Actions workflow in the next step.
-
-## Adding the GitHub Actions Workflow
-
-If the cookiecutter template was not used, manually create a workflow file.
-
-Navigate to your GitHub repository and create the folder (if it doesn’t exist):
-
-    mkdir -p .github/workflows/
-
-Create a new YAML workflow file:
-
-    touch .github/workflows/deploy-jupyter-book.yml
-
-Add the following content to deploy-jupyter-book.yml:
-
-```
-name: Deploy Jupyter Book
-
-on:
-  push:
-    branches:
-      - main  # Deploys whenever changes are pushed to main
-
-jobs:
-  build-deploy:
-    runs-on: ubuntu-latest
-
-    steps:
-    - name: Checkout repository
-      uses: actions/checkout@v4
-
-    - name: Set up Python
-      uses: actions/setup-python@v4
-      with:
-        python-version: "3.9"
-
-    - name: Install dependencies
-      run: |
-        pip install jupyter-book ghp-import
-
-    - name: Build the Jupyter Book
-      run: |
-        jupyter-book build .
-
-    - name: Deploy to GitHub Pages
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      run: |
-        git config --global user.email "github-actions[bot]@users.noreply.github.com"
-        git config --global user.name "github-actions[bot]"
-        ghp-import -n -p -f _build/html -b gh-pages
+```bash
+brew install git-lfs sox
+git lfs install
+git clone https://github.com/francescopapaleo/audio-signal-processing-notebooks.git
+cd audio-signal-processing-notebooks
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+jupyter lab
 ```
 
-This workflow will:
-✅ Automatically build the Jupyter Book when main is updated.
-✅ Deploy the built book to gh-pages using GitHub Actions.
+If you cloned the repository before installing Git LFS, run `git lfs pull` to download the audio.
 
-### Ensuring GitHub Pages is Set Up Correctly
+## Build the Site
 
-1. Go to GitHub → Your Repository → Settings → Pages.
-1. Ensure Source is set to Deploy from a branch.
-1. Select Branch: gh-pages.
-1. Click Save if needed.
+The site is built with [MyST](https://mystmd.org), which needs [Node.js](https://nodejs.org) 22 or later. This is the version used to publish it:
 
-### Committing and Pushing the Workflow to GitHub
+```bash
+npm install -g mystmd@1.15.0
+myst start
+```
 
-Once the workflow file is added, commit and push the changes:
+If plots or images are missing in the preview, the theme cached in `_build/` is older than your MyST version. Stop the preview, delete the cached theme, and start again:
 
-    git add .github/workflows/deploy-jupyter-book.yml
+```bash
+myst clean --templates --yes
+myst start
+```
 
-    git commit -m "Add GitHub Actions workflow for Jupyter Book deployment"
-    
-    git push origin main
+The build publishes the outputs saved in the notebooks; it does not execute them. After changing code, run the notebook and save it before committing.
 
-To manually trigger a deployment, you can push an empty commit:
+## Publishing
 
-    git commit --allow-empty -m "Trigger GitHub Pages deployment"
-    
-    git push origin main
+- `.github/workflows/notebooks.yml` runs all the notebooks. It is started by hand from the GitHub Actions page while the notebooks are under review.
+- Every push to `main` builds the site and publishes it on GitHub Pages (`.github/workflows/deploy.yml`).
 
-Checking Deployment Status
+## Contributing
 
-Go to GitHub → Your Repository → Actions.
-Find the "Deploy Jupyter Book" workflow run.
-Ensure the build and push steps succeed.
+See [CONTRIBUTING.md](CONTRIBUTING.md). The state of the project and the remaining tasks are in [STATUS.md](STATUS.md).
 
-Visit the website at:
+## License
 
-    https://francescopapaleo.github.io/audio-signal-processing/
-
-### Ignoring Build Files Locally
-
-To avoid unnecessary Git commits, add _build/ to .gitignore:
-
-    echo "_build/" >> .gitignore
-    
-    git add .gitignore
-    
-    git commit -m "Ignore _build/ folder"
-    
-    git push origin main
-
-
-:::{hint}
-
-**Want to interact with the audio widget in your browser?**
-
-You can launch this notebook on [Binder](https://mybinder.org/) to play with the phase shift slider and listen to the audio output live, right in your web browser.
-
-**How to do it:**
-1. Click the "Rocket" or "Binder" badge at the top of this notebook (or visit [mybinder.org](https://mybinder.org/)).
-2. Paste the GitHub repository URL for this project into Binder, or use any provided launch link.
-3. Once the environment loads, navigate to this notebook file.
-4. Move the "Phase shift" slider to change the phase difference between the two waves and press the play button to listen.
-
-:::
+[Creative Commons Attribution-ShareAlike 4.0 International](LICENSE.md) (CC BY-SA 4.0).

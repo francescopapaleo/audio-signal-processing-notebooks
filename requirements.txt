@@ -5,3 +5,5 @@ pandas
 matplotlib
 numpy
 plotly
+scipy
+sox  # also needs the SoX program (macOS: brew install sox)

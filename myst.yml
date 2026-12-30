@@ -7,7 +7,7 @@ project:
   jupyter: true
   authors:
     - name: Francesco Papaleo
-  license: CC-BY-4.0
+  license: CC-BY-SA-4.0
   subject: Audio Signal Processing
   bibliography: references.bib
   references:
