@@ -6,5 +6,5 @@ title: References
 
 :::{div}
 :class: hidden
-{cite:p}`davis1990sound,ebu3306,ebur68,farina2000simultaneous,fink2016crossfading,hartmann2016transaural,itu646,itu2051,loy2007musimathics,moebs2016university,parker2016aliasing,smith2007mdft,smith1997dspguide,suzuki2024equal,wikipedia_surround,zolzer2011dafx,zotter2019ambisonics`
+{cite:p}`davis1990sound,ebu3306,ebur68,ebur128,farina2000simultaneous,fink2016crossfading,hartmann2016transaural,itu646,itu2051,loy2006musimathics,loy2007musimathics,moebs2016university,parker2016aliasing,smith2007mdft,smith1997dspguide,suzuki2024equal,wikipedia_surround,zolzer2011dafx,zotter2019ambisonics`
 :::
