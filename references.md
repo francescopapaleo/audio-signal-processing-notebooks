@@ -1,7 +1,10 @@
 ---
 title: References
-bibliography:
-    - references.bib
 ---
 
+% MyST only lists the sources cited on this page: cite every entry of references.bib here, in alphabetical order.
 
+:::{div}
+:class: hidden
+{cite:p}`davis1990sound,farina2000simultaneous,fink2016crossfading,hartmann2016transaural,moebs2016university,smith2007mdft,suzuki2024equal`
+:::
