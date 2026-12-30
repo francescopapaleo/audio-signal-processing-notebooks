@@ -6,5 +6,5 @@ title: References
 
 :::{div}
 :class: hidden
-{cite:p}`davis1990sound,farina2000simultaneous,fink2016crossfading,hartmann2016transaural,itu646,itu2051,microsoft_waveformatextensible,moebs2016university,smith2007mdft,smith1997dspguide,suzuki2024equal,zotter2019ambisonics`
+{cite:p}`davis1990sound,farina2000simultaneous,fink2016crossfading,hartmann2016transaural,itu646,itu2051,microsoft_waveformatextensible,moebs2016university,parker2016aliasing,smith2007mdft,smith1997dspguide,suzuki2024equal,zotter2019ambisonics`
 :::
