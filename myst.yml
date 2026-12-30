@@ -50,7 +50,7 @@ project:
         - file: docs/02_digital_audio/03_waveforms.ipynb
         - file: docs/02_digital_audio/04_normalization_dc_rms.ipynb
         - file: docs/02_digital_audio/06_loudness.ipynb
-        - file: docs/02_digital_audio/07_sound_music_descriptors.ipynb
+        - file: docs/02_digital_audio/07_spatial_audio_formats.ipynb
         - file: docs/02_digital_audio/08_working_with_audio_files.ipynb
     - title: Mathematics
       children:
@@ -79,6 +79,9 @@ project:
         - file: docs/07_reverberation/23_convolution_reverb.ipynb
         - file: docs/07_reverberation/24_spring_reverb.ipynb
         - file: docs/07_reverberation/26_feedback_delay_network.ipynb
+    - title: Sound and Music Description
+      children:
+        - file: docs/08_sound_music_description/01_sound_music_descriptors.ipynb
     - file: references.md
     
 site:
