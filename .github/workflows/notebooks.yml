@@ -1,0 +1,28 @@
+# Executes every notebook, to catch code that no longer runs.
+# The site itself is published by deploy.yml, from the outputs saved in the notebooks.
+name: Run notebooks
+on:
+  # Manual only while the notebooks are under review: see STATUS.md
+  workflow_dispatch:
+
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          lfs: true
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+          cache: pip
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y sox
+          pip install -r requirements.txt
+      - name: Execute all notebooks
+        run: find docs -name '*.ipynb' -print0 | xargs -0 -n 4 -P 4 jupyter nbconvert --to notebook --execute --output-dir "$RUNNER_TEMP/executed"

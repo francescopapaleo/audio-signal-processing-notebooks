@@ -46,8 +46,10 @@ Ready to contribute? Here's how to set up `Audio Signal Processing with Python` 
 
 1. Fork the repo on GitHub.
 2. Clone your fork locally.
-3. Install your local copy into a virtualenv, e.g., using `conda`.
-4. Create a branch for local development and make changes locally.
+3. Install Git LFS and the Python dependencies, as described in the [README](README.md).
+4. Create a branch for local development and make changes locally. Run the notebooks you change and save their outputs: the site publishes them as they are.
+   Support every scientific statement with a source you have read, such as a paper, a textbook or a standard, and cite it on the page. Product documentation is not a scientific source.
+   When you cite a new source, add it to `references.bib` and to `references.md`: the References page only shows the sources cited on it.
 5. Commit your changes and push your branch to GitHub.
 6. Submit a pull request through the GitHub website.
 
