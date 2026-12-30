@@ -49,9 +49,8 @@ project:
         - file: docs/02_digital_audio/02_quantization.ipynb
         - file: docs/02_digital_audio/03_waveforms.ipynb
         - file: docs/02_digital_audio/04_normalization_dc_rms.ipynb
-        - file: docs/02_digital_audio/06_loudness.ipynb
-        - file: docs/02_digital_audio/07_spatial_audio_formats.ipynb
-        - file: docs/02_digital_audio/08_working_with_audio_files.ipynb
+        - file: docs/02_digital_audio/05_loudness.ipynb
+        - file: docs/02_digital_audio/06_working_with_audio_files.ipynb
     - title: Mathematics
       children:
         - file: docs/03_mathematics/13_complex_numbers.ipynb
@@ -79,9 +78,14 @@ project:
         - file: docs/07_reverberation/23_convolution_reverb.ipynb
         - file: docs/07_reverberation/24_spring_reverb.ipynb
         - file: docs/07_reverberation/26_feedback_delay_network.ipynb
+    - title: Spatial Audio
+      children:
+        - file: docs/08_spatial_audio/02_spatial_audio_formats.ipynb
+        - file: docs/08_spatial_audio/03_amplitude_panning.ipynb
+        - file: docs/08_spatial_audio/04_binaural_audio.ipynb
     - title: Sound and Music Description
       children:
-        - file: docs/08_sound_music_description/01_sound_music_descriptors.ipynb
+        - file: docs/09_sound_music_description/01_sound_music_descriptors.ipynb
     - file: references.md
     
 site:

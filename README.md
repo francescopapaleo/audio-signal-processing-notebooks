@@ -7,13 +7,14 @@ An open book that explains audio signal processing with Python, plots and sound 
 ## Contents
 
 1. Fundamentals of sound: sound waves, phase, amplitude and decibels
-2. Digital audio: sampling, quantization, waveforms, levels, loudness, spatial audio formats, audio files
+2. Digital audio: sampling, quantization, waveforms, levels, loudness, audio files
 3. Mathematics: complex numbers, linear algebra, linear systems
 4. Time analysis
 5. Frequency domain: Fourier transform, filters
 6. Convolution: impulse responses, sweep measurements
 7. Reverberation: convolution, spring and feedback delay network reverbs
-8. Sound and music description
+8. Spatial audio: formats, panning, Ambisonics, Wave Field Synthesis, binaural
+9. Sound and music description
 
 The table of contents is defined in `myst.yml`.
 
